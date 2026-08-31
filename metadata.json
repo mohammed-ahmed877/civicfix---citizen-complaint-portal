@@ -1,0 +1,6 @@
+{
+  "name": "CivicFix – Citizen Complaint Portal",
+  "description": "A complete civic problem reporting and tracking platform for citizens and municipal officers with real-time status, priority scoring, duplicate detection, and AI briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
